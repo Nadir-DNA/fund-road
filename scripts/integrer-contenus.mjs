@@ -3,9 +3,10 @@
 // front-matter + Markdown -> shared/editorial.generated.ts (HTML + FAQPage).
 import { readFileSync, writeFileSync, readdirSync, mkdirSync, copyFileSync } from "node:fs";
 import { join, basename } from "node:path";
+import { fileURLToPath } from "node:url";
 
-const SRC = process.argv[2] ?? join(new URL("..", import.meta.url).pathname, "contenus");
-const ROOT = new URL("..", import.meta.url).pathname;
+const ROOT = fileURLToPath(new URL("..", import.meta.url)).replace(/[\\/]+$/, "");
+const SRC = process.argv[2] ?? join(ROOT, "contenus");
 const DEST = join(ROOT, "contenus");
 
 const cleanText = (s) => String(s)
@@ -90,7 +91,7 @@ function renderMarkdown(md) {
 
 const files = readdirSync(SRC).filter((f) => f.endsWith(".md"));
 const pages = files.map((file) => {
-  const raw = readFileSync(join(SRC, file), "utf8");
+  const raw = readFileSync(join(SRC, file), "utf8").replace(/\r\n/g, "\n");
   const { meta, body } = frontMatter(raw);
   if (meta.statut !== "prêt-à-intégrer") throw new Error(`${file} : statut « ${meta.statut} »`);
   const faqMatch = body.match(/```json\n([\s\S]*?)\n```/);

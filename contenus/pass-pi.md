@@ -1,10 +1,10 @@
 ---
 url: /aides/pass-pi
 title: "Pass PI INPI : 50 % des frais, jusqu'à 3 000 €"
-meta_description: "Le Pass PI de l'INPI rembourse 50 % d'une prestation en propriété industrielle, jusqu'à 3 000 € par pass. Conditions, démarche et dépenses éligibles."
+meta_description: "Le Pass PI de l'INPI prend en charge 50 % d'une prestation en propriété industrielle, jusqu'à 3 000 €. Conditions et démarche."
 h1: "Pass PI : faire financer sa propriété industrielle"
 statut: prêt-à-intégrer
-date_verification: 2026-11-10
+date_verification: 2026-11-30
 ---
 
 # Pass PI : faire financer sa propriété industrielle
@@ -23,7 +23,7 @@ Ce n'est ni une subvention versée en cash, ni un remboursement de taxes : c'est
 | Nombre de Pass PI | jusqu'à **3 prestations** dans la vie de l'entreprise, via 3 Pass PI distincts | INPI |
 | Montant cumulé maximum | **10 000 €** de prestations, soit **5 000 €** de financement INPI | INPI |
 
-Source : page officielle « Pass PI », [inpi.fr](https://www.inpi.fr/nos-solutions/financer-sa-propriete-intellectuelle/pass-pi). Vérifiée le 10/11/2026.
+Source : page officielle « Pass PI », [inpi.fr](https://www.inpi.fr/nos-solutions/financer-sa-propriete-intellectuelle/pass-pi). Vérifiée le 30 novembre 2026.
 
 Deux conséquences pratiques :
 
@@ -43,7 +43,7 @@ L'INPI classe les dépenses éligibles en six familles :
 
 Le financement porte sur une **prestation réalisée par un expert** : conseil en propriété industrielle, avocat, ou autre professionnel compétent.
 
-## Qui peut en bénéficier
+## Pass PI INPI : qui peut en bénéficier ?
 
 - **Une PME indépendante**, y compris une TPE, au sens de la définition européenne : moins de 250 personnes, et chiffre d'affaires annuel n'excédant pas 50 M€ ou total de bilan n'excédant pas 43 M€.
 - **Engagée dans un accompagnement « Coaching INPI »** : le Pass PI s'inscrit dans ce parcours, il ne se demande pas isolément.
@@ -71,6 +71,12 @@ Pour y accéder, deux conditions :
 - avoir bénéficié d'un **entretien spécifique** avec son chargé d'affaires, ou d'un **Pass brevetabilité** portant au moins en partie sur le projet technique déposé ;
 - **demander le remboursement partiel des taxes de dépôt auprès de l'EUIPO**, dans le cadre du dispositif SME Fund.
 
+## Pass PI et CIR : deux logiques différentes
+
+Le Pass PI finance une **prestation de propriété industrielle**. Le [crédit d'impôt recherche](/aides/credit-impot-recherche) finance des **dépenses de R&D** déclarées au fisc. Les deux peuvent coexister dans une même entreprise, mais ils ne visent pas la même dépense.
+
+Une même dépense ne peut pas être couverte deux fois. Si la prestation de PI entre dans la base du CIR, l'aide reçue doit être prise en compte dans le montage. Faites valider l'articulation par votre service des impôts des entreprises avant de déposer.
+
 ## Les erreurs qui font perdre l'aide
 
 1. **Déposer un brevet avant d'avoir vu l'INPI.** Le Pass PI finance une prestation encadrée ; une dépense engagée seule n'entre pas dans le mécanisme.
@@ -82,32 +88,39 @@ Pour y accéder, deux conditions :
 
 ## Questions fréquentes
 
-**Quel est le montant du Pass PI ?**
-L'INPI finance 50 % d'une prestation dont le coût peut atteindre 6 000 €, soit jusqu'à 3 000 € par Pass PI, dans la limite de 5 000 € de financement cumulé par entreprise.
+### Qui peut demander le Pass PI ?
 
-**Qui peut bénéficier du Pass PI ?**
-Une PME indépendante au sens européen, y compris une TPE, engagée dans un accompagnement Coaching INPI, innovante ou porteuse d'un projet innovant, immatriculée en France ou dans les DROM-COM.
+Une PME indépendante au sens européen, y compris une TPE, engagée dans un accompagnement Coaching INPI, innovante ou porteuse d'un projet innovant, immatriculée en France ou dans les DROM-COM. Les sociétés civiles, les sociétés à exercice libéral et les entreprises individuelles sont exclues.
 
-**Le Pass PI finance-t-il le dépôt d'un brevet ?**
-Oui, via le volet Brevet Français, qui aide à financer les demandes de brevets et certificats d'utilité, sous condition d'un entretien avec un chargé d'affaires et d'une demande de remboursement partiel des taxes auprès de l'EUIPO.
+### Quelles prestations sont couvertes ?
 
-**Combien de fois peut-on utiliser le Pass PI ?**
-Jusqu'à trois fois dans la vie de l'entreprise, via trois Pass PI distincts, avec un plafond cumulé de 5 000 € de financement INPI.
+Six familles : environnement technologique et brevets, protection à l'international, contrats de R&D et transferts, évaluation et fiscalité de la PI, analyse précontentieuse, protection du numérique et cybersécurité. La prestation doit être réalisée par un expert.
 
-**Comment demander le Pass PI ?**
-En rencontrant un chargé d'affaires de l'INPI en délégation régionale : c'est lui qui qualifie le besoin et déclenche le dispositif.
+### Comment se fait la demande ?
+
+En rencontrant un chargé d'affaires de l'INPI en délégation régionale. Il construit le plan d'actions, qualifie le besoin, déclenche le Pass PI et valide la prestation avec vous. Il n'y a pas de formulaire public indépendant.
+
+### Combien de pass par entreprise ?
+
+Trois prestations maximum dans la vie de l'entreprise, via trois Pass PI distincts. Le montant cumulé est plafonné à 10 000 € de prestations, soit 5 000 € de financement INPI.
+
+### Le Pass PI est-il cumulable avec le CIR ?
+
+Oui, les deux dispositifs peuvent coexister. Le Pass PI finance une prestation de propriété industrielle, le CIR porte sur des dépenses de R&D. Une même dépense ne peut pas être couverte deux fois : faites valider le montage par votre service des impôts des entreprises.
 
 ## Pour aller plus loin
 
+- [Crédit d'impôt recherche](/aides/credit-impot-recherche) : le calcul, la déclaration et le remboursement.
 - [Aides à l'innovation](/aides) : le panorama par étape de projet.
 - [Subventions Bpifrance](/aides/subventions-bpifrance) : les aides non remboursables à la maturation.
-- [Bourse French Tech](bourse-french-tech.md) : jusqu'à 30 000 € pour un projet innovant.
+- [Bourse French Tech](/fonds/bourse-french-tech) : jusqu'à 30 000 € pour un projet innovant.
 - [Préparer son dossier](/entrepreneurs) : structurer les pièces d'un dossier de financement.
 - [Référentiel](/referentiel) : les pièces et documents à rassembler.
 
 ## Sources
 
-- INPI, page « Pass PI » : taux de 50 %, coût de prestation jusqu'à 6 000 €, financement jusqu'à 3 000 € par pass, trois pass maximum, plafond cumulé de 10 000 € de prestations et 5 000 € de financement, six familles de prestations, conditions d'éligibilité et exclusions, mécanisme d'accompagnement, volet Brevet Français et renvoi au SME Fund. Lue le 10/11/2026.
+- INPI, page « Pass PI », publiée le 15 janvier 2025 : taux de 50 %, coût de prestation jusqu'à 6 000 €, financement jusqu'à 3 000 € par pass, trois pass maximum, plafond cumulé de 10 000 € de prestations et 5 000 € de financement, six familles de prestations, conditions d'éligibilité et exclusions, mécanisme d'accompagnement, volet Brevet Français et renvoi au SME Fund. Lue le 30 novembre 2026.
+- impots.gouv.fr, « Puis-je prétendre au crédit impôt recherche ? », modifié le 15 octobre 2026 : déduction des subventions publiques de la base CIR. Lue le 30 novembre 2026.
 
 ```json
 {
@@ -116,42 +129,42 @@ En rencontrant un chargé d'affaires de l'INPI en délégation régionale : c'es
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Quel est le montant du Pass PI ?",
+      "name": "Qui peut demander le Pass PI ?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "L'INPI finance 50 % d'une prestation dont le coût peut atteindre 6 000 €, soit jusqu'à 3 000 € par Pass PI, dans la limite de 5 000 € de financement cumulé par entreprise."
+        "text": "Une PME indépendante au sens européen, y compris une TPE, engagée dans un accompagnement Coaching INPI, innovante ou porteuse d'un projet innovant, immatriculée en France ou dans les DROM-COM. Les sociétés civiles, les sociétés à exercice libéral et les entreprises individuelles sont exclues."
       }
     },
     {
       "@type": "Question",
-      "name": "Qui peut bénéficier du Pass PI ?",
+      "name": "Quelles prestations sont couvertes ?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Une PME indépendante au sens européen, y compris une TPE, engagée dans un accompagnement Coaching INPI, innovante ou porteuse d'un projet innovant, immatriculée en France ou dans les DROM-COM."
+        "text": "Six familles : environnement technologique et brevets, protection à l'international, contrats de R&D et transferts, évaluation et fiscalité de la PI, analyse précontentieuse, protection du numérique et cybersécurité. La prestation doit être réalisée par un expert."
       }
     },
     {
       "@type": "Question",
-      "name": "Le Pass PI finance-t-il le dépôt d'un brevet ?",
+      "name": "Comment se fait la demande ?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Oui, via le volet Brevet Français, qui aide à financer les demandes de brevets et certificats d'utilité, sous condition d'un entretien avec un chargé d'affaires et d'une demande de remboursement partiel des taxes auprès de l'EUIPO."
+        "text": "En rencontrant un chargé d'affaires de l'INPI en délégation régionale. Il construit le plan d'actions, qualifie le besoin, déclenche le Pass PI et valide la prestation avec vous. Il n'y a pas de formulaire public indépendant."
       }
     },
     {
       "@type": "Question",
-      "name": "Combien de fois peut-on utiliser le Pass PI ?",
+      "name": "Combien de pass par entreprise ?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Jusqu'à trois fois dans la vie de l'entreprise, via trois Pass PI distincts, avec un plafond cumulé de 5 000 € de financement INPI."
+        "text": "Trois prestations maximum dans la vie de l'entreprise, via trois Pass PI distincts. Le montant cumulé est plafonné à 10 000 € de prestations, soit 5 000 € de financement INPI."
       }
     },
     {
       "@type": "Question",
-      "name": "Comment demander le Pass PI ?",
+      "name": "Le Pass PI est-il cumulable avec le CIR ?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "En rencontrant un chargé d'affaires de l'INPI en délégation régionale : c'est lui qui qualifie le besoin et déclenche le dispositif."
+        "text": "Oui, les deux dispositifs peuvent coexister. Le Pass PI finance une prestation de propriété industrielle, le CIR porte sur des dépenses de R&D. Une même dépense ne peut pas être couverte deux fois : faites valider le montage par votre service des impôts des entreprises."
       }
     }
   ]

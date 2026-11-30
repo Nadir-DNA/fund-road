@@ -53,7 +53,7 @@ test("SEO : la page d'un programme public reprend ses critères sourcés et une 
 test("SEO : une fiche éditoriale validée remplace la fiche générique", () => {
   const html = renderProfile(index, { id: "b2", slug: "bourse-french-tech", kind: "public", name: "Bourse French Tech", criteria: {} });
   assert.match(html, /<title>Bourse French Tech : 30 000 €, conditions et dossier<\/title>/);
-  assert.match(html, /<h1>Bourse French Tech<\/h1>/);
+  assert.match(html, /<h1>Bourse French Tech \(BFT\) : 30 000 € pour mûrir un projet<\/h1>/);
   assert.ok(html.includes('"@type":"FAQPage"'));
   assert.match(html, /Questions fréquentes/);
 });

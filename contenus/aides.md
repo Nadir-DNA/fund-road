@@ -40,9 +40,7 @@ La liste des programmes de ce stade, leur nature (subvention ou avance remboursa
 
 ### 3. Les aides à la propriété industrielle
 
-Un brevet, une marque ou un dessin se déposent, et ces dépenses se financent. Le dispositif [Pass PI](/fonds/pass-pi) accompagne la structuration de la propriété industrielle des PME : recherche documentaire, brevetabilité, dépôt en France et à l'export, selon un barème de dépenses éligibles.
-
-Le plafond et le taux applicables sont indiqués sur la fiche officielle du dispositif.
+Un brevet, une marque ou un dessin se déposent, et ces dépenses se financent. Le dispositif [Pass PI](pass-pi.md) accompagne la structuration de la propriété industrielle des PME : l'INPI prend en charge **50 % d'une prestation**, jusqu'à **3 000 € par pass** et **5 000 € de financement** sur la vie de l'entreprise.
 
 ### 4. Les prêts d'honneur
 
@@ -53,6 +51,18 @@ Un prêt d'honneur n'est **pas une subvention** : c'est un prêt à taux zéro, 
 | [Prêt d'honneur Initiative France](pret-honneur-initiative-france.md) | Création, reprise ou développement, via une association locale | **3 000 à 50 000 €** | taux 0, sans garantie ; décision par un comité d'agrément |
 
 Source : Initiative France, page « Financement : le prêt d'honneur Initiative », lue le 10/11/2026.
+
+### 5. Les aides fiscales et le statut JEI
+
+Toutes les aides à l'innovation ne sont pas des subventions. Le crédit d'impôt recherche et le crédit d'impôt innovation se calculent sur les dépenses de l'année et se déclarent avec les résultats fiscaux ; le statut JEI ne verse rien et ouvre des exonérations.
+
+| Dispositif | Pour qui | Avantage | Détail |
+|---|---|---|---|
+| [Crédit d'impôt recherche](credit-impot-recherche.md) | Entreprises qui engagent des dépenses de R&D | **30 %** des dépenses jusqu'à 100 M€ | Déclaration avec les résultats, formulaire 2069-A |
+| [Crédit d'impôt innovation](credit-impot-innovation.md) | PME | **20 %** des dépenses de conception d'un prototype ou d'une installation pilote | Dans la limite de 400 000 € de dépenses par an |
+| [Statut JEI](statut-jei.md) | PME innovantes de moins de 8 ou 11 ans | Exonérations de cotisations sociales et, pour les entreprises créées avant 2024, d'impôt sur les bénéfices | Une qualification, pas une subvention |
+
+Sources : les fiches officielles citées sur chaque page (impots.gouv.fr, BOSS, Bpifrance, INPI), lues le 30/11/2026 ; le détail des conditions est sur chaque fiche.
 
 ## Comment choisir, selon l'étape
 

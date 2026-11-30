@@ -1,17 +1,17 @@
 ---
 url: /fonds/bourse-french-tech-lab
-title: "Bourse French Tech Lab : 20 000 à 60 000 €, conditions"
-meta_description: "Bourse French Tech Lab : 20 000 à 60 000 €, jusqu'à 100 % des dépenses, 12 mois, pour renforcer l'équipe fondatrice d'un projet deeptech."
-h1: "Bourse French Tech Lab"
+title: "BFT Lab (Bourse French Tech Lab) : 20 000 à 60 000 €"
+meta_description: "BFT Lab (Bourse French Tech Lab) : 20 000 à 60 000 €, jusqu'à 100 % des dépenses sur 12 mois, pour renforcer l'équipe fondatrice."
+h1: "Bourse French Tech Lab (BFT Lab)"
 statut: prêt-à-intégrer
-date_verification: 2026-11-10
+date_verification: 2026-11-30
 ---
 
-# Bourse French Tech Lab
+# Bourse French Tech Lab (BFT Lab)
 
-La Bourse French Tech Lab (BFT Lab) ne finance pas un produit : elle finance la **montée en compétences business de l'équipe fondatrice** d'un projet de recherche. L'objectif affiché par Bpifrance est que l'équipe s'empare elle-même des sujets entrepreneuriaux, sans les déléguer à des prestataires externes, pour préparer la création d'une future startup.
+La Bourse French Tech Lab, ou BFT Lab, ne finance pas un produit : elle finance la **montée en compétences business de l'équipe fondatrice** d'un projet de recherche. L'objectif affiché par Bpifrance est que l'équipe s'empare elle-même des sujets entrepreneuriaux, sans les déléguer à des prestataires externes, pour préparer la création d'une future startup.
 
-C'est donc une aide en amont de la création, portée non par la startup mais par l'**organisme de recherche** dont dépend le projet.
+C'est donc une aide en amont de la création, portée non par la startup mais par l'**organisme de recherche** dont dépend le projet. Elle fait partie du cluster Bourse French Tech, avec la [BFT](/fonds/bourse-french-tech) et la [BFT Émergence](/fonds/bourse-french-tech-emergence).
 
 ## À qui s'adresse la Bourse French Tech Lab
 
@@ -25,7 +25,7 @@ L'aide finance ensuite l'équipe du projet :
 - une **équipe complémentaire** : chercheur(s) et co-fondateur au profil entrepreneurial ;
 - ou un **chercheur unique**.
 
-Sources : fiche officielle Bpifrance « Bourse French Tech Lab », [bpifrance.fr/catalogue-offres/bourse-french-tech-lab](https://www.bpifrance.fr/catalogue-offres/bourse-french-tech-lab). Vérifié le 10/11/2026.
+Sources : fiche officielle Bpifrance « Bourse French Tech Lab », [bpifrance.fr/catalogue-offres/bourse-french-tech-lab](https://www.bpifrance.fr/catalogue-offres/bourse-french-tech-lab). Vérifiée le 30 novembre 2026.
 
 ## Montant et nature de l'aide
 
@@ -72,41 +72,43 @@ La fiche officielle ne publie pas de liste de pièces. À titre indicatif, un do
 
 1. **Déposer au nom de la startup.** Le porteur est l'ORDC, pas la société à créer.
 2. **Présenter un projet de développement produit.** L'aide finance la montée en compétences de l'équipe, pas de la R&D sous-traitée.
-3. **Postuler hors comité de valorisation.** L'appartenance au PUI — ou au comité de valorisation local — est une condition d'entrée.
+3. **Postuler hors comité de valorisation.** L'appartenance au PUI, ou au comité de valorisation local, est une condition d'entrée.
 4. **Calibrer un budget d'équipe complète pour un chercheur seul.** Les fourchettes diffèrent : 20 000 à 40 000 € dans ce cas.
 5. **Appliquer le taux de 100 % à d'autres aides.** Chaque dispositif a son propre taux.
 
 ## Questions fréquentes
 
-**Quel est le montant de la Bourse French Tech Lab ?**
+### Quel est le montant de la Bourse French Tech Lab ?
+
 De 20 000 € à 60 000 € pour une équipe complémentaire (chercheur et co-fondateur), de 20 000 € à 40 000 € pour un chercheur unique, avec une prise en charge pouvant aller jusqu'à 100 % des dépenses retenues.
 
-**Qui porte la demande ?**
+### Qui porte la demande ?
+
 Un organisme de recherche et de diffusion de la connaissance (ORDC) à activités majoritairement non économiques, membre d'un comité de valorisation de PUI ou d'un comité de valorisation de territoire sans PUI.
 
-**Faut-il déjà avoir créé sa société ?**
+### Faut-il déjà avoir créé sa société ?
+
 Non : le dispositif prépare la création d'une future startup, il intervient en amont.
 
-**Quelle est la durée de l'aide ?**
+### Quelle est la durée de l'aide ?
+
 12 mois.
 
-**La BFT Lab est-elle une aide d'État ?**
+### La BFT Lab est-elle une aide d'État ?
+
 Non : la fiche Bpifrance la classe hors aide d'État.
 
 ## Pour aller plus loin
 
-- [Pulsalys](/fonds/pulsalys) : incubateur et accélérateur deeptech de l'Université de Lyon, de l'idée au prototype.
-- [Atlanpole](/fonds/atlanpole) : technopole et incubateur de Nantes, de l'idée au pré-amorçage, en Pays de la Loire.
-- [DECA-BFC](/fonds/deca-bfc) : incubateur de la recherche publique en Bourgogne-Franche-Comté, spécialisé deeptech.
-- [Bourse French Tech](bourse-french-tech.md) : jusqu'à 30 000 € pour une entreprise de moins d'un an.
-- [Bourse French Tech Émergence](bourse-french-tech-emergence.md) : jusqu'à 90 000 € pour un projet deeptech.
+- [Bourse French Tech](/fonds/bourse-french-tech) : jusqu'à 30 000 € pour une PME qui mûrit un projet innovant.
+- [Bourse French Tech Émergence](/fonds/bourse-french-tech-emergence) : jusqu'à 90 000 € pour un projet deeptech.
 - [Concours i-Lab](/fonds/concours-i-lab) : le concours national de création d'entreprises technologiques.
 - [Toutes les aides à l'innovation](/aides) : le panorama par étape de projet.
 - [Préparer son dossier sur Fund Road](/entrepreneurs) : structurer les informations demandées par un financeur.
 
 ## Sources
 
-- Bpifrance, fiche « Bourse French Tech Lab », catalogue des offres, rubrique « Subventions et avances remboursables » : objet de l'aide, profil ORDC, comité de valorisation, montants (20 000 à 60 000 € / 20 000 à 40 000 €), taux jusqu'à 100 %, durée de 12 mois, absence de frais, régime hors aide d'État. Lue le 10/11/2026.
+- Bpifrance, fiche « Bourse French Tech Lab », catalogue des offres : objet de l'aide, profil ORDC, comité de valorisation, montants (20 000 à 60 000 € / 20 000 à 40 000 €), taux jusqu'à 100 %, durée de 12 mois, absence de frais, régime hors aide d'État. Lue le 30 novembre 2026.
 - Contexte historique : le communiqué Bpifrance du 11 janvier 2023 annonçait, au lancement, une fourchette de 30 000 à 120 000 €. Cette annonce est antérieure à la fiche actuelle, qui fait référence pour les montants et les conditions.
 
 ```json
@@ -157,3 +159,5 @@ Non : la fiche Bpifrance la classe hors aide d'État.
   ]
 }
 ```
+
+---

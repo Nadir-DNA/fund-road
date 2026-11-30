@@ -1,17 +1,17 @@
 ---
 url: /fonds/bourse-french-tech-emergence
 title: "Bourse French Tech Émergence : 90 000 € pour la deeptech"
-meta_description: "Jusqu'à 90 000 € pour un projet deeptech de moins d'un an : conditions, taux de 50 à 70 %, durée de 12 à 18 mois, pièces et erreurs fréquentes."
-h1: "Bourse French Tech Émergence"
+meta_description: "Bourse French Tech Émergence (BFT Émergence) : jusqu'à 90 000 € pour un projet deeptech de moins d'un an. Conditions, taux, durée et pièces."
+h1: "Bourse French Tech Émergence (BFT Émergence)"
 statut: prêt-à-intégrer
-date_verification: 2026-11-10
+date_verification: 2026-11-30
 ---
 
-# Bourse French Tech Émergence
+# Bourse French Tech Émergence (BFT Émergence)
 
-La Bourse French Tech Émergence est la version deeptech de la Bourse French Tech. Même logique — financer la maturation d'un projet innovant — mais un plafond beaucoup plus élevé, **90 000 €**, et une condition qui change tout : le projet doit être **qualifié deeptech** selon le référentiel Bpifrance.
+La Bourse French Tech Émergence est la version deeptech de la Bourse French Tech. Même logique, financer la maturation d'un projet innovant, mais un plafond beaucoup plus élevé, **90 000 €**, et une condition qui change tout : le projet doit être **qualifié deeptech** selon le référentiel Bpifrance.
 
-C'est l'aide à viser quand la technologie elle-même est le risque : un procédé à valider, une preuve de concept à durcir, un transfert du laboratoire vers un produit. Une innovation d'usage ou de service ne relève pas, en principe, de cette qualification.
+C'est l'aide à viser quand la technologie elle-même est le risque : un procédé à valider, une preuve de concept à durcir, un transfert du laboratoire vers un produit. Une innovation d'usage ou de service ne relève pas, en principe, de cette qualification. Elle fait partie du cluster Bourse French Tech, avec la [BFT](/fonds/bourse-french-tech) et la [BFT Lab](/fonds/bourse-french-tech-lab).
 
 ## À qui s'adresse la Bourse French Tech Émergence
 
@@ -19,7 +19,7 @@ C'est l'aide à viser quand la technologie elle-même est le risque : un procéd
 - **Un projet à fort contenu technologique**, qualifié deeptech selon le référentiel Bpifrance en vigueur.
 - **Un projet qui nécessite une phase de maturation** et une validation technico-économique avant la mise sur le marché.
 
-Sources : fiche officielle Bpifrance « Bourse French Tech Émergence », [bpifrance.fr/catalogue-offres/bourse-french-tech-emergence](https://www.bpifrance.fr/catalogue-offres/bourse-french-tech-emergence). Vérifié le 10/11/2026.
+Sources : fiche officielle Bpifrance « Bourse French Tech Émergence », [bpifrance.fr/catalogue-offres/bourse-french-tech-emergence](https://www.bpifrance.fr/catalogue-offres/bourse-french-tech-emergence). Vérifiée le 30 novembre 2026.
 
 ## Montant et nature de l'aide
 
@@ -34,7 +34,7 @@ Sources : fiche officielle Bpifrance « Bourse French Tech Émergence », [bpifr
 | Financement | Aide de l'État, fonds PIA4 ou Fonds pour l'innovation et l'industrie (FII) | Bpifrance |
 | Régime d'aides d'État | Régime cadre exempté de notification RDI (recherche, développement, innovation) | Bpifrance |
 
-Deux conséquences pratiques de ces lignes :
+Deux conséquences pratiques :
 
 1. **Le 70 % n'est pas la règle.** Le taux de droit commun est de 50 %, le 70 % dépend de la catégorie d'entreprise.
 2. **La durée est plus courte que pour la BFT** (12 à 18 mois contre 24). Le programme doit être calibré en conséquence dès le départ.
@@ -77,35 +77,37 @@ Le formulaire et les pièces demandées sont précisés par Bpifrance au moment 
 
 ## Questions fréquentes
 
-**Quel est le montant de la Bourse French Tech Émergence ?**
+### Quel est le montant de la Bourse French Tech Émergence ?
+
 Jusqu'à 90 000 €, avec une prise en charge de 50 % des dépenses éligibles, portée à 70 % selon la catégorie d'entreprise.
 
-**Quelle différence avec la Bourse French Tech ?**
+### Quelle différence avec la Bourse French Tech ?
+
 Le plafond (90 000 € contre 30 000 €), la durée (12 à 18 mois contre 24) et l'exigence de qualification deeptech. Les deux visent une entreprise de moins d'un an.
 
-**Faut-il être qualifié deeptech pour candidater ?**
+### Faut-il être qualifié deeptech pour candidater ?
+
 Oui. La qualification se fait selon le référentiel Bpifrance en vigueur, et elle est instruite avec le dossier.
 
-**Peut-on financer des dépenses déjà engagées ?**
+### Peut-on financer des dépenses déjà engagées ?
+
 Non. Aucune dépense antérieure au dépôt de la demande n'est retenue.
 
-**Qui finance l'aide ?**
+### Qui finance l'aide ?
+
 L'État, sur des fonds du Programme d'investissement d'avenir (PIA4) ou du Fonds pour l'innovation et l'industrie (FII), dans le cadre du régime RDI.
 
 ## Pour aller plus loin
 
-- [IncubAlliance](/fonds/incuballiance) : incubateur technologique de Paris-Saclay, de l'idée au prototype, en Île-de-France.
-- [Linksium](/fonds/linksium) : société d'accélération du transfert de technologies de Grenoble Alpes, spécialisée en deeptech.
-- [Angels Santé](/fonds/angels-sante) : réseau de business angels santé, medtech et biotech, du pré-amorçage à l'amorçage.
-- [Bourse French Tech](bourse-french-tech.md) : jusqu'à 30 000 € pour un projet innovant.
-- [Bourse French Tech Lab](bourse-french-tech-lab.md) : avant la création, via un organisme de recherche membre d'un comité de valorisation.
+- [Bourse French Tech](/fonds/bourse-french-tech) : jusqu'à 30 000 € pour un projet innovant.
+- [Bourse French Tech Lab](/fonds/bourse-french-tech-lab) : avant la création, via un organisme de recherche membre d'un comité de valorisation.
 - [Concours i-Lab](/fonds/concours-i-lab) : jusqu'à 600 000 €, dans la limite de 60 % des dépenses éligibles.
 - [Aides à l'innovation](/aides) : le panorama par étape de projet.
 - [Préparer son dossier](/entrepreneurs) : vérifier les pièces et la cohérence du plan de financement.
 
 ## Sources
 
-- Bpifrance, fiche « Bourse French Tech Émergence » : montant, taux, durée, profil, modalités de versement, financement PIA4/FII, régime RDI, absence de frais. Lue le 10/11/2026.
+- Bpifrance, fiche « Bourse French Tech Émergence » : montant, taux, durée, profil, modalités de versement, financement PIA4/FII, régime RDI, absence de frais. Lue le 30 novembre 2026.
 - Référentiel deeptech et pièces de qualification : précisés par Bpifrance au dépôt.
 
 ```json
