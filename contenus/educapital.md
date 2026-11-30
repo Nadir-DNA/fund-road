@@ -1,7 +1,7 @@
 ---
 url: /fonds/educapital
-title: "Educapital : critères, ticket et candidature | Fund Road"
-meta_description: "Educapital. Ticket : jusqu’à 10 M€. Stade : Amorçage, Série A, Série B et plus. Zone : Europe. Candidature sur Fund Road."
+title: "Educapital : fonds edtech, jusqu'à 10 M€ par investissement"
+meta_description: "Educapital investit dans l'éducation et le travail, du late seed à la série B, jusqu'à 10 M€ par investissement. Thèses, portefeuille et contact."
 h1: "Educapital"
 statut: prêt-à-intégrer
 date_verification: 2026-11-17

@@ -1,7 +1,7 @@
 ---
 url: /aides/pret-honneur-reseau-entreprendre
-title: "Prêt d'honneur Réseau Entreprendre : 15 000 à 50 000 €"
-meta_description: "Prêt d'honneur Réseau Entreprendre : 15 000 à 50 000 € à taux zéro, sans garantie, avec 2 à 3 ans d'accompagnement. Conditions, parcours et dossier."
+title: "Prêt d'honneur Réseau Entreprendre : 0 %, sans garantie"
+meta_description: "Prêt d'honneur Réseau Entreprendre : 15 000 à 50 000 € à taux zéro, sans garantie, pour les créateurs qui embauchent. Conditions et dossier."
 h1: "Prêt d'honneur Réseau Entreprendre"
 statut: prêt-à-intégrer
 date_verification: 2026-11-10

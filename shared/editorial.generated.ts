@@ -110,8 +110,8 @@ export const editorial: Record<string, EditorialPage> = {
     faq: {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Comment déposer un dossier Bpifrance ?","acceptedAnswer":{"@type":"Answer","text":"Selon le dispositif : plateforme de dépôt Bpifrance pour i-Nov, modalités publiées sur la page du concours pour i-Lab, contact indiqué sur la fiche officielle pour les bourses French Tech."}},{"@type":"Question","name":"Y a-t-il des frais de dossier chez Bpifrance ?","acceptedAnswer":{"@type":"Answer","text":"Non pour les bourses French Tech : Bpifrance indique l'absence de frais de dossier et de frais d'instruction."}},{"@type":"Question","name":"Comment l'aide est-elle versée ?","acceptedAnswer":{"@type":"Answer","text":"En deux tranches pour les bourses : une première à la signature, le solde à l'achèvement, après rapport de fin de programme et état des dépenses acquittées."}},{"@type":"Question","name":"Quand la première tranche est-elle versée ?","acceptedAnswer":{"@type":"Answer","text":"À la signature du contrat, après levée des éventuelles clauses suspensives (bourses French Tech)."}},{"@type":"Question","name":"Combien de temps prend l'instruction ?","acceptedAnswer":{"@type":"Answer","text":"Les fiches officielles ne publient pas ce délai."}}]},
   },
   "/fonds/educapital": {
-    title: "Educapital : critères, ticket et candidature | Fund Road",
-    description: "Educapital. Ticket : jusqu’à 10 M€. Stade : Amorçage, Série A, Série B et plus. Zone : Europe. Candidature sur Fund Road.",
+    title: "Educapital : fonds edtech, jusqu'à 10 M€ par investissement",
+    description: "Educapital investit dans l'éducation et le travail, du late seed à la série B, jusqu'à 10 M€ par investissement. Thèses, portefeuille et contact.",
     h1: "Educapital",
     date: "2026-11-17",
     validated: true,
@@ -281,8 +281,8 @@ export const editorial: Record<string, EditorialPage> = {
     faq: {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Le prêt d'honneur est-il une subvention ?","acceptedAnswer":{"@type":"Answer","text":"Non. C'est un prêt à taux 0, sans garantie demandée, qui doit être remboursé. Il renforce l'apport personnel et les fonds propres."}},{"@type":"Question","name":"Quel montant peut-on obtenir ?","acceptedAnswer":{"@type":"Answer","text":"Entre 3 000 € et 50 000 € selon le projet et la décision du comité d'agrément. Le montant moyen accordé par le réseau est de 10 000 €."}},{"@type":"Question","name":"Faut-il une garantie ou un apport personnel ?","acceptedAnswer":{"@type":"Answer","text":"Aucune garantie n'est demandée. Le prêt d'honneur vient justement renforcer l'apport personnel, il ne s'y substitue pas."}},{"@type":"Question","name":"Qui décide de l'attribution ?","acceptedAnswer":{"@type":"Answer","text":"Un comité d'agrément local, composé de chefs d'entreprise et d'experts bénévoles du territoire. La décision lui appartient."}},{"@type":"Question","name":"Le prêt d'honneur aide-t-il à obtenir un prêt bancaire ?","acceptedAnswer":{"@type":"Answer","text":"C'est son rôle principal : pour 1 € de prêt d'honneur accordé, les banques prêtent en moyenne 9,5 €, selon Initiative France."}}]},
   },
   "/aides/pret-honneur-reseau-entreprendre": {
-    title: "Prêt d'honneur Réseau Entreprendre : 15 000 à 50 000 €",
-    description: "Prêt d'honneur Réseau Entreprendre : 15 000 à 50 000 € à taux zéro, sans garantie, avec 2 à 3 ans d'accompagnement. Conditions, parcours et dossier.",
+    title: "Prêt d'honneur Réseau Entreprendre : 0 %, sans garantie",
+    description: "Prêt d'honneur Réseau Entreprendre : 15 000 à 50 000 € à taux zéro, sans garantie, pour les créateurs qui embauchent. Conditions et dossier.",
     h1: "Prêt d'honneur Réseau Entreprendre",
     date: "2026-11-10",
     validated: true,
