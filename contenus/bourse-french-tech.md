@@ -9,7 +9,7 @@ date_verification: 2026-11-30
 
 # Bourse French Tech (BFT) : 30 000 € pour mûrir un projet
 
-La Bourse French Tech, souvent appelée BFT, est la première aide publique que beaucoup de créateurs de startup rencontrent : une subvention de 30 000 € au maximum, versée à une très jeune entreprise pour financer la maturation d'une innovation. Elle ne finance ni un produit fini, ni du matériel, ni du marketing. Elle finance la phase où l'on vérifie qu'une idée tient techniquement et qu'un marché existe.
+La Bourse French Tech, souvent appelée BFT, est la première aide publique que beaucoup de créateurs de startup rencontrent : une subvention de 30 000 € au maximum, versée à une PME pour financer la maturation d'une innovation. Elle ne finance ni un produit fini, ni du matériel, ni du marketing. Elle finance la phase où l'on vérifie qu'une idée tient techniquement et qu'un marché existe.
 
 Elle est aussi souvent mal comprise : le stade de l'entreprise et la date d'engagement des dépenses décident de la recevabilité. Et le nom « Bourse French Tech » recouvre trois dispositifs distincts, la BFT, la BFT Lab et la BFT Émergence, qui ne visent ni le même porteur ni le même stade.
 

@@ -83,7 +83,7 @@ Jusqu'à 90 000 €, avec une prise en charge de 50 % des dépenses éligibles, 
 
 ### Quelle différence avec la Bourse French Tech ?
 
-Le plafond (90 000 € contre 30 000 €), la durée (12 à 18 mois contre 24) et l'exigence de qualification deeptech. Les deux visent une entreprise de moins d'un an.
+Le plafond (90 000 € contre 30 000 €), la durée (12 à 18 mois contre 24) et l'exigence de qualification deeptech. Seule l'Émergence exige une entreprise immatriculée depuis moins d'un an ; la BFT s'adresse à une PME en phase de maturation, sans condition d'ancienneté sur la fiche Bpifrance.
 
 ### Faut-il être qualifié deeptech pour candidater ?
 
@@ -128,7 +128,7 @@ L'État, sur des fonds du Programme d'investissement d'avenir (PIA4) ou du Fonds
       "name": "Quelle différence avec la Bourse French Tech ?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Le plafond (90 000 € contre 30 000 €), la durée (12 à 18 mois contre 24) et l'exigence de qualification deeptech. Les deux visent une entreprise de moins d'un an."
+        "text": "Le plafond (90 000 € contre 30 000 €), la durée (12 à 18 mois contre 24) et l'exigence de qualification deeptech. Seule l'Émergence exige une entreprise immatriculée depuis moins d'un an ; la BFT s'adresse à une PME en phase de maturation, sans condition d'ancienneté sur la fiche Bpifrance."
       }
     },
     {

@@ -71,7 +71,7 @@ Sources : les fiches officielles citées sur chaque page (impots.gouv.fr, BOSS, 
 - **Société de moins d'un an, deeptech** : [Bourse French Tech Émergence](bourse-french-tech-emergence.md).
 - **Projet technologique en création ou société de moins de deux ans** : [concours i-Lab](/fonds/concours-i-lab), avec un calendrier de concours à surveiller.
 - **Besoin de renforcer l'apport personnel** : [prêt d'honneur](pret-honneur-initiative-france.md), en parallèle d'une demande bancaire.
-- **Besoin de protéger une technologie** : [Pass PI](/fonds/pass-pi).
+- **Besoin de protéger une technologie** : [Pass PI](/aides/pass-pi).
 
 Une même entreprise peut cumuler plusieurs aides, dans les limites des règles d'aides d'État, à vérifier dispositif par dispositif.
 
@@ -104,7 +104,7 @@ Non. Les dispositifs cités se demandent directement auprès de l'organisme (Bpi
 ## Pour aller plus loin
 
 - [Bourse French Tech](bourse-french-tech.md), [Bourse French Tech Émergence](bourse-french-tech-emergence.md), [Bourse French Tech Lab](bourse-french-tech-lab.md)
-- [Concours i-Lab](/fonds/concours-i-lab), [Pass PI](/fonds/pass-pi)
+- [Concours i-Lab](/fonds/concours-i-lab), [Pass PI](/aides/pass-pi)
 - [Prêt d'honneur Initiative France](pret-honneur-initiative-france.md)
 - [Annuaire des financeurs](/annuaire) : les autres sources de financement, par stade et par secteur.
 
