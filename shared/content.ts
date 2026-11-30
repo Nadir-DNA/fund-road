@@ -354,6 +354,18 @@ export const pageMeta: Record<string, { title: string; description: string }> =
       title: "Pass PI INPI : 50 % de vos frais de propriété industrielle",
       description: "Pass PI : l'INPI finance 50 % d'une prestation en propriété industrielle, jusqu'à 3 000 € par pass et 5 000 € par entreprise. Conditions et démarche.",
     },
+    "/aides/statut-jei": {
+      title: "Statut JEI : conditions et exonérations (2026)",
+      description: "Le statut JEI ouvre des exonérations sociales et fiscales aux jeunes PME innovantes. Conditions, durée, démarche et pièges à éviter.",
+    },
+    "/aides/credit-impot-recherche": {
+      title: "Crédit d'impôt recherche : calcul et déclaration",
+      description: "Le CIR couvre 30 % des dépenses de R&D jusqu'à 100 M€. Activités éligibles, calcul, formulaire 2069-A et remboursement pour les PME.",
+    },
+    "/aides/credit-impot-innovation": {
+      title: "Crédit d'impôt innovation : 20 % pour prototyper",
+      description: "Le CII couvre 20 % des dépenses de conception d'un prototype ou d'une installation pilote, dans la limite de 400 000 € par an.",
+    },
     "/aides/pret-honneur-reseau-entreprendre": {
       title: "Prêt d'honneur Réseau Entreprendre : 15 000 à 50 000 €",
       description: "Prêt d'honneur Réseau Entreprendre : 15 000 à 50 000 € à taux zéro, sans garantie, avec 2 à 3 ans d'accompagnement. Conditions, parcours et dossier.",

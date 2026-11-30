@@ -1,6 +1,7 @@
 import test from "node:test";
 import assert from "node:assert/strict";
 const { editorial } = await import("../shared/editorial.generated.ts");
+const { pageMeta } = await import("../shared/content.ts");
 
 const texte = (html: string) => html
   .replace(/<[^>]+>/g, " ")
@@ -28,6 +29,7 @@ test("Contenus éditoriaux : métadonnées, HTML, FAQ alignée et liens internes
     }
   }
   assert.ok(editorial["/aides"]);
+  for (const [url] of entries) if (url.startsWith("/aides")) assert.ok(url in pageMeta, `${url} absent de pageMeta : route 404`);
   assert.ok(editorial["/aides/subventions-bpifrance"]);
   assert.ok(editorial["/aides/pret-honneur-initiative-france"]);
   assert.ok(editorial["/fonds/bourse-french-tech"]);
